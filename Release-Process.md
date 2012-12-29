@@ -1,6 +1,6 @@
 To release a new version of Symmetry:
 
-1. Add the issues fixed in this release to the [Release Notes](Release Notes).
+1. Add the issues fixed in this release to the [Release Notes](Release Notes)
 
 1. Tag the release:
 
