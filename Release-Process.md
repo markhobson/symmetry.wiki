@@ -26,7 +26,7 @@ To release a new version of Symmetry:
 
         Symmetry X.Y.Z is now available in the central Maven repository:
 
-        http://search.maven.org/#search|ga|1|g:"org.hobsoft.symmetry"%20AND%20v:"X.Y.Z"
+        http://search.maven.org/#search|ga|1|g%3A"org.hobsoft.symmetry"%20AND%20v%3A"X.Y.Z"
 
         Release notes are available here:
 
