@@ -1,6 +1,6 @@
 To release a new version of Symmetry:
 
-1. Tag the release: `mvn release:clean release:prepare`
+1. Tag the release (use Git Bash and not Cygwin under Windows): `mvn release:clean release:prepare`
 1. `git pull`
 1. Workaround aggregate Javadoc bug that requires it installing prior to release:perform: `mvn clean install -f target/checkout/pom.xml`
 1. Build and deploy the release: `mvn release:perform -Darguments=-Dgpg.passphrase=<passphrase>`
