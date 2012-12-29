@@ -28,6 +28,10 @@ To release a new version of Symmetry:
 
         http://search.maven.org/#search|ga|1|g:"org.hobsoft.symmetry"%20AND%20v:"X.Y.Z"
 
+        Release notes are available here:
+
+        https://github.com/markhobson/symmetry/wiki/Release-Notes
+
         Enjoy,
 
         Mark
