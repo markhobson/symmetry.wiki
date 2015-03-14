@@ -16,7 +16,7 @@ To release a new version of Symmetry:
 
         mvn clean install -f target/checkout/pom.xml
 
-1. [Close and release the Nexus staging repository](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
+1. [Close and release the Nexus staging repository](http://central.sonatype.org/pages/releasing-the-deployment.html)
 1. Wait for sync to central (every two hours)
 1. Announce the release on the mailing lists:
 
