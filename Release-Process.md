@@ -6,8 +6,6 @@ To release a new version of Symmetry:
 
         mvn release:clean release:prepare
 
-    **Note:** Use Git Bash and not Cygwin under Windows due to path separator problems.
-
 1. Build and deploy the release:
 
         mvn release:perform -Darguments=-Dgpg.passphrase=<passphrase>
@@ -16,8 +14,8 @@ To release a new version of Symmetry:
 
         mvn clean install -f target/checkout/pom.xml
 
-1. [Close and release the Nexus staging repository](http://central.sonatype.org/pages/releasing-the-deployment.html)
-1. Wait for sync to central (every two hours)
+1. Wait for [Sonatype OSSRH](http://central.sonatype.org/pages/ossrh-guide.html) to sync to central (every ten minutes)
+
 1. Announce the release on the mailing lists:
 
         To: Symmetry Users List <symmetry-users@googlegroups.com>
